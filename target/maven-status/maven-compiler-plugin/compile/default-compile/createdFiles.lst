@@ -1,0 +1,4 @@
+com\ambeed\springbootapp\model\Student.class
+com\ambeed\springbootapp\repository\StudentRepository.class
+com\ambeed\springbootapp\controller\MainController.class
+com\ambeed\springbootapp\Springbootapp.class
